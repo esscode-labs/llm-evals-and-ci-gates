@@ -2,12 +2,14 @@
  "s1-mean": 0.853,
  "s2-stdev": 0.043,
  "s3-interval": [
-  0.818,
-  0.888
+  0.808,
+  0.898
  ],
  "s4-noise": "noise",
  "s5-worse": "worse",
  "s6-better": "better",
- "s7-runs": 16,
- "s8-stdev-one": 0.0
+ "s7-runs": 19,
+ "s8-stdev-one": 0.0,
+ "s9-paired-noise": "noise",
+ "s10-paired-better": "better"
 }

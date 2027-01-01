@@ -7,12 +7,12 @@ Lección 06 del curso «Evaluaciones de LLM y barreras de calidad en CI: medir, 
 Fixture: `data/fixtures/ev/lab-06/` (las respuestas esperadas las usa solo la comprobación).
 
 1. Lee los anclajes en `data/fixtures/ev/lab-06/scenarios.json`: puntuación humana, puntuación del evaluador y longitud de cada respuesta.
-2. Completa `agreement`, `mean_offset`, `length_bias`, `order_flip_rate` y `best_threshold`.
+2. Completa `agreement`, `weighted_kappa`, `mean_offset`, `length_bias`, `order_flip_rate`, `best_threshold`, `threshold_accuracy` y `held_out_check`.
 3. Ejecuta `python -m checks lab-06`.
 
 ## Rómpelo a propósito
 
-Usa el umbral 4 por defecto en lugar de `best_threshold` y compara el acuerdo con la decisión humana de aprobar.
+Informa la exactitud del umbral con las mismas anclas con las que lo elegiste y compárala con el número de las anclas reservadas de `held_out_check`.
 
 ## Resultado esperado
 

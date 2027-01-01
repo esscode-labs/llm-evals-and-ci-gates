@@ -7,7 +7,7 @@ Lección 05 del curso «Evaluaciones de LLM y barreras de calidad en CI: medir, 
 Fixture: `data/fixtures/ev/lab-05/` (las respuestas esperadas las usa solo la comprobación).
 
 1. Lee las fórmulas en `noise.py`; los escenarios traen las tasas de aprobación de seis ejecuciones repetidas de tres versiones.
-2. Completa `mean`, `stdev`, `interval`, `verdict` y `runs_needed`.
+2. Completa `mean`, `stdev`, `interval`, `verdict`, `paired_verdict` y `runs_needed`.
 3. Ejecuta `python -m checks lab-05`.
 
 ## Rómpelo a propósito

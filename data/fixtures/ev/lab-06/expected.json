@@ -6,5 +6,14 @@
  "s5-threshold": 5,
  "s6-perfect": 1.0,
  "s7-no-spread": 0.0,
- "s8-threshold-tie": 5
+ "s8-threshold-tie": 5,
+ "s9-kappa": 0.931,
+ "s10-held-out": {
+  "t": 4,
+  "fit_accuracy": 1.0,
+  "held_out_accuracy": 0.833,
+  "held_out_at_4": 0.833
+ },
+ "s11-kappa-perfect": 1.0,
+ "s12-kappa-always-generous": 0.0
 }

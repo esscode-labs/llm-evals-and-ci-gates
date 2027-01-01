@@ -47,7 +47,7 @@ Las reglas que usan las comprobaciones (por ejemplo: una respuesta aprueba cuand
 ## Límites honestos
 
 - El bot es un falso. Un modelo real falla de más maneras y de formas menos ordenadas que estos cinco defectos, y su ruido no es un solo número.
-- La fórmula del intervalo del laboratorio 5 es una aproximación normal aproximada; con muy pocas ejecuciones es demasiado optimista. La lección lo dice.
+- El laboratorio 5 usa una tabla pequeña de valores t (un intervalo del 95 %) y una comparación por pares con los mismos elementos. Con muy pocas ejecuciones el intervalo sigue siendo ancho y aproximado: un bootstrap o un conjunto más grande es la respuesta honesta. La lección lo dice.
 - Los sesgos del evaluador stub están puestos a propósito para que los encuentres; un evaluador real tiene sesgos que debes medir igual.
 - Las comprobaciones por patrones (laboratorios 2, 10 y 11) atrapan solo formas conocidas; un enmascarador o un paquete de ataques es un piso, no una garantía.
 - Las unidades de las reglas de presupuesto son ejemplos etiquetados, no precios ni cantidades de tokens.

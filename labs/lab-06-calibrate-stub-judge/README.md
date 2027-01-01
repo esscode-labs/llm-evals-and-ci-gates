@@ -7,12 +7,12 @@ Lesson 06 of the course 'LLM Evals and CI Gates: Measure, Calibrate and Block Ba
 Fixture: `data/fixtures/ev/lab-06/` (the expected answers are used only by the check).
 
 1. Read the anchors in `data/fixtures/ev/lab-06/scenarios.json`: human score, judge score and length of each reply.
-2. Fill `agreement`, `mean_offset`, `length_bias`, `order_flip_rate` and `best_threshold`.
+2. Fill `agreement`, `weighted_kappa`, `mean_offset`, `length_bias`, `order_flip_rate`, `best_threshold`, `threshold_accuracy` and `held_out_check`.
 3. Run `python -m checks lab-06`.
 
 ## Break it on purpose
 
-Use the default threshold 4 instead of `best_threshold` and compare the agreement with the human pass decision.
+Report the accuracy of the threshold on the same anchors you picked it on, and compare it with the held-out number from `held_out_check`.
 
 ## Expected result
 

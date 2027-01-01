@@ -47,7 +47,7 @@ The rules the checks use (for example: a reply passes when every fact is present
 ## Honest limits
 
 - The bot is a fake. A real model fails in more ways and in less tidy ways than these five defects, and its noise is not a single number.
-- The interval formula in lab 5 is a rough normal approximation; with very few runs it is too optimistic. The lesson says so.
+- Lab 5 uses a small table of t values (a 95% interval) and a "same items, two builds" pairing. With very few runs the interval is still wide and rough: a bootstrap or a bigger set is the honest answer. The lesson says so.
 - The stub judge biases are built in so that you can find them; a real judge has biases you must measure the same way.
 - Pattern checks (labs 2, 10 and 11) catch known shapes only; a scrubber or an attack pack is a floor, not a guarantee.
 - Units in the budget rules are labelled examples, not prices and not token counts.

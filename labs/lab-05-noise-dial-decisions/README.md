@@ -7,7 +7,7 @@ Lesson 05 of the course 'LLM Evals and CI Gates: Measure, Calibrate and Block Ba
 Fixture: `data/fixtures/ev/lab-05/` (the expected answers are used only by the check).
 
 1. Read the formulas in `noise.py`; the scenarios hold the pass rates of six repeated runs of three builds.
-2. Fill `mean`, `stdev`, `interval`, `verdict` and `runs_needed`.
+2. Fill `mean`, `stdev`, `interval`, `verdict`, `paired_verdict` and `runs_needed`.
 3. Run `python -m checks lab-05`.
 
 ## Break it on purpose

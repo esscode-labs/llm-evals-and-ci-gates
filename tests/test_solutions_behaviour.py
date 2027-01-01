@@ -22,8 +22,9 @@ def test_interval_and_runs_needed_by_hand():
     m = load("lab-05-noise-dial-decisions", "noise.py")
     assert m.mean([0.8, 0.9]) == 0.85
     assert m.stdev([0.8, 0.9]) == 0.071
-    assert m.interval([0.8, 0.9, 0.85, 0.85]) == [0.809, 0.891]
-    assert m.runs_needed(0.04, 0.02) == 16
+    assert m.interval([0.8, 0.9, 0.85, 0.85]) == [0.785, 0.915]
+    assert m.runs_needed(0.04, 0.02) == 19
+    assert m.paired_verdict([1, 0, 0, 1], [1, 1, 1, 1]) == "noise"
 
 
 def test_gate_priority_hard_before_budget():
