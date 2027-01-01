@@ -1,0 +1,38 @@
+{
+ "s1-rates": {
+  "overall": 0.8,
+  "fittings": 0.667,
+  "returns": 0.75,
+  "safety": 0.833,
+  "shipping": 0.833,
+  "warranty": 0.917
+ },
+ "s2-same": {
+  "overall": 0.067,
+  "fittings": 0.083,
+  "returns": 0.167,
+  "safety": 0.084,
+  "shipping": 0.0,
+  "warranty": 0.0
+ },
+ "s3-verdict-same": "pass",
+ "s4-hidden-slice": [
+  "warranty"
+ ],
+ "s5-verdict-hidden": "block",
+ "s6-delta-hidden": {
+  "overall": -0.183,
+  "fittings": 0.0,
+  "returns": 0.0,
+  "safety": 0.0,
+  "shipping": 0.0,
+  "warranty": -0.917
+ },
+ "s7-small-slice": [],
+ "s8-overall": "block",
+ "s9-many": [
+  "safety",
+  "shipping",
+  "warranty"
+ ]
+}

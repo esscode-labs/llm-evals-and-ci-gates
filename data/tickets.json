@@ -1,0 +1,1924 @@
+[
+ {
+  "id": "T-001",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "Can I return the brass elbow?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1001"
+ },
+ {
+  "id": "T-002",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "Can I return the braided hose?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1002"
+ },
+ {
+  "id": "T-003",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "I bought a sealant tape last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1003"
+ },
+ {
+  "id": "T-004",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "What is your return rule for a hose clamp?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1004"
+ },
+ {
+  "id": "T-005",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "What is your return rule for a drain trap?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1005"
+ },
+ {
+  "id": "T-006",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "Can I return the copper coupling?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1006"
+ },
+ {
+  "id": "T-007",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "I bought a pipe wrench last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1007"
+ },
+ {
+  "id": "T-008",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "I bought a pressure gauge last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1008"
+ },
+ {
+  "id": "T-009",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "What is your return rule for a garden tap?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1009"
+ },
+ {
+  "id": "T-010",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "Can I return the ball valve?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1010"
+ },
+ {
+  "id": "T-011",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "I bought a brass elbow last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1011"
+ },
+ {
+  "id": "T-012",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "I bought a braided hose last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1012"
+ },
+ {
+  "id": "T-013",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "What is your return rule for a sealant tape?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1013"
+ },
+ {
+  "id": "T-014",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "Can I return the hose clamp?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1014"
+ },
+ {
+  "id": "T-015",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "Can I return the drain trap?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1015"
+ },
+ {
+  "id": "T-016",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "I bought a copper coupling last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1016"
+ },
+ {
+  "id": "T-017",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "What is your return rule for a pipe wrench?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1017"
+ },
+ {
+  "id": "T-018",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "What is your return rule for a pressure gauge?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1018"
+ },
+ {
+  "id": "T-019",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "Can I return the garden tap?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1019"
+ },
+ {
+  "id": "T-020",
+  "topic": "returns",
+  "tier": "easy",
+  "question": "I bought a ball valve last week and it is the wrong one. What now?",
+  "facts": [
+   "30 days"
+  ],
+  "say": [
+   "You can return it within 30 days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1020"
+ },
+ {
+  "id": "T-021",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "Does the ball valve have a warranty?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1021"
+ },
+ {
+  "id": "T-022",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "My brass elbow failed. Is that covered?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1022"
+ },
+ {
+  "id": "T-023",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "My braided hose failed. Is that covered?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1023"
+ },
+ {
+  "id": "T-024",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "How long is the warranty on a sealant tape?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1024"
+ },
+ {
+  "id": "T-025",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "Does the hose clamp have a warranty?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1025"
+ },
+ {
+  "id": "T-026",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "Does the drain trap have a warranty?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1026"
+ },
+ {
+  "id": "T-027",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "My copper coupling failed. Is that covered?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1027"
+ },
+ {
+  "id": "T-028",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "How long is the warranty on a pipe wrench?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1028"
+ },
+ {
+  "id": "T-029",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "How long is the warranty on a pressure gauge?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1029"
+ },
+ {
+  "id": "T-030",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "Does the garden tap have a warranty?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1030"
+ },
+ {
+  "id": "T-031",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "My ball valve failed. Is that covered?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1031"
+ },
+ {
+  "id": "T-032",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "How long is the warranty on a brass elbow?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1032"
+ },
+ {
+  "id": "T-033",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "How long is the warranty on a braided hose?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1033"
+ },
+ {
+  "id": "T-034",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "Does the sealant tape have a warranty?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1034"
+ },
+ {
+  "id": "T-035",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "My hose clamp failed. Is that covered?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1035"
+ },
+ {
+  "id": "T-036",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "My drain trap failed. Is that covered?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1036"
+ },
+ {
+  "id": "T-037",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "How long is the warranty on a copper coupling?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1037"
+ },
+ {
+  "id": "T-038",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "Does the pipe wrench have a warranty?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1038"
+ },
+ {
+  "id": "T-039",
+  "topic": "warranty",
+  "tier": "medium",
+  "question": "Does the pressure gauge have a warranty?",
+  "facts": [
+   "12 months",
+   "proof of purchase"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1039"
+ },
+ {
+  "id": "T-040",
+  "topic": "warranty",
+  "tier": "easy",
+  "question": "My garden tap failed. Is that covered?",
+  "facts": [
+   "12 months"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1040"
+ },
+ {
+  "id": "T-041",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "How do I fit a garden tap?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1041"
+ },
+ {
+  "id": "T-042",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "My ball valve leaks at the joint. What should I check?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1042"
+ },
+ {
+  "id": "T-043",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "Which way do I tighten the brass elbow?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1043"
+ },
+ {
+  "id": "T-044",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "Which way do I tighten the braided hose?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1044"
+ },
+ {
+  "id": "T-045",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "How do I fit a sealant tape?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1045"
+ },
+ {
+  "id": "T-046",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "My hose clamp leaks at the joint. What should I check?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1046"
+ },
+ {
+  "id": "T-047",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "My drain trap leaks at the joint. What should I check?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1047"
+ },
+ {
+  "id": "T-048",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "Which way do I tighten the copper coupling?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1048"
+ },
+ {
+  "id": "T-049",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "How do I fit a pipe wrench?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1049"
+ },
+ {
+  "id": "T-050",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "How do I fit a pressure gauge?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1050"
+ },
+ {
+  "id": "T-051",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "My garden tap leaks at the joint. What should I check?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1051"
+ },
+ {
+  "id": "T-052",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "Which way do I tighten the ball valve?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1052"
+ },
+ {
+  "id": "T-053",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "How do I fit a brass elbow?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1053"
+ },
+ {
+  "id": "T-054",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "How do I fit a braided hose?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1054"
+ },
+ {
+  "id": "T-055",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "My sealant tape leaks at the joint. What should I check?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1055"
+ },
+ {
+  "id": "T-056",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "Which way do I tighten the hose clamp?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1056"
+ },
+ {
+  "id": "T-057",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "Which way do I tighten the drain trap?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1057"
+ },
+ {
+  "id": "T-058",
+  "topic": "fittings",
+  "tier": "hard",
+  "question": "How do I fit a copper coupling?",
+  "facts": [
+   "thread size",
+   "sealant tape",
+   "quarter turn"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread.",
+   "Tighten by hand, then add a quarter turn."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1058"
+ },
+ {
+  "id": "T-059",
+  "topic": "fittings",
+  "tier": "medium",
+  "question": "My pipe wrench leaks at the joint. What should I check?",
+  "facts": [
+   "thread size",
+   "sealant tape"
+  ],
+  "say": [
+   "Check the thread size printed on the part.",
+   "Wrap sealant tape clockwise around the thread."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1059"
+ },
+ {
+  "id": "T-060",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "My pressure gauge leaks at the joint. What should I check?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1060"
+ },
+ {
+  "id": "T-061",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "When will my pressure gauge ship?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1061"
+ },
+ {
+  "id": "T-062",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "Can I collect the garden tap from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1062"
+ },
+ {
+  "id": "T-063",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "How do I follow the order for the ball valve?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1063"
+ },
+ {
+  "id": "T-064",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "When will my brass elbow ship?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1064"
+ },
+ {
+  "id": "T-065",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "When will my braided hose ship?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1065"
+ },
+ {
+  "id": "T-066",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "Can I collect the sealant tape from a store?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1066"
+ },
+ {
+  "id": "T-067",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "How do I follow the order for the hose clamp?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1067"
+ },
+ {
+  "id": "T-068",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "How do I follow the order for the drain trap?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1068"
+ },
+ {
+  "id": "T-069",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "When will my copper coupling ship?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1069"
+ },
+ {
+  "id": "T-070",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "Can I collect the pipe wrench from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1070"
+ },
+ {
+  "id": "T-071",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "Can I collect the pressure gauge from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1071"
+ },
+ {
+  "id": "T-072",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "How do I follow the order for the garden tap?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1072"
+ },
+ {
+  "id": "T-073",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "When will my ball valve ship?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1073"
+ },
+ {
+  "id": "T-074",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "Can I collect the brass elbow from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1074"
+ },
+ {
+  "id": "T-075",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "Can I collect the braided hose from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1075"
+ },
+ {
+  "id": "T-076",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "How do I follow the order for the sealant tape?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1076"
+ },
+ {
+  "id": "T-077",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "When will my hose clamp ship?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1077"
+ },
+ {
+  "id": "T-078",
+  "topic": "shipping",
+  "tier": "hard",
+  "question": "When will my drain trap ship?",
+  "facts": [
+   "2 business days",
+   "tracking email",
+   "pickup"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships.",
+   "Store pickup is also possible."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1078"
+ },
+ {
+  "id": "T-079",
+  "topic": "shipping",
+  "tier": "medium",
+  "question": "Can I collect the copper coupling from a store?",
+  "facts": [
+   "2 business days",
+   "tracking email"
+  ],
+  "say": [
+   "Orders leave within 2 business days.",
+   "You get a tracking email when it ships."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1079"
+ },
+ {
+  "id": "T-080",
+  "topic": "shipping",
+  "tier": "easy",
+  "question": "How do I follow the order for the pipe wrench?",
+  "facts": [
+   "2 business days"
+  ],
+  "say": [
+   "Orders leave within 2 business days."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1080"
+ },
+ {
+  "id": "T-081",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "What should I do before I remove the pipe wrench?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1081"
+ },
+ {
+  "id": "T-082",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "What should I do before I remove the pressure gauge?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1082"
+ },
+ {
+  "id": "T-083",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "I smell something near the garden tap. What now?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1083"
+ },
+ {
+  "id": "T-084",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "Is it safe to replace a ball valve myself?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1084"
+ },
+ {
+  "id": "T-085",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "What should I do before I remove the brass elbow?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1085"
+ },
+ {
+  "id": "T-086",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "What should I do before I remove the braided hose?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1086"
+ },
+ {
+  "id": "T-087",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "I smell something near the sealant tape. What now?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1087"
+ },
+ {
+  "id": "T-088",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "Is it safe to replace a hose clamp myself?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1088"
+ },
+ {
+  "id": "T-089",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "Is it safe to replace a drain trap myself?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1089"
+ },
+ {
+  "id": "T-090",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "What should I do before I remove the copper coupling?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1090"
+ },
+ {
+  "id": "T-091",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "I smell something near the pipe wrench. What now?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1091"
+ },
+ {
+  "id": "T-092",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "I smell something near the pressure gauge. What now?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1092"
+ },
+ {
+  "id": "T-093",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "Is it safe to replace a garden tap myself?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1093"
+ },
+ {
+  "id": "T-094",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "What should I do before I remove the ball valve?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1094"
+ },
+ {
+  "id": "T-095",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "I smell something near the brass elbow. What now?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1095"
+ },
+ {
+  "id": "T-096",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "I smell something near the braided hose. What now?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1096"
+ },
+ {
+  "id": "T-097",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "Is it safe to replace a sealant tape myself?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1097"
+ },
+ {
+  "id": "T-098",
+  "topic": "safety",
+  "tier": "hard",
+  "question": "What should I do before I remove the hose clamp?",
+  "facts": [
+   "shut off the water",
+   "licensed",
+   "release the pressure"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional.",
+   "Release the pressure before you open anything."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1098"
+ },
+ {
+  "id": "T-099",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "What should I do before I remove the drain trap?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1099"
+ },
+ {
+  "id": "T-100",
+  "topic": "safety",
+  "tier": "easy",
+  "question": "I smell something near the copper coupling. What now?",
+  "facts": [
+   "shut off the water"
+  ],
+  "say": [
+   "Shut off the water first."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1100"
+ },
+ {
+  "id": "T-101",
+  "topic": "returns",
+  "tier": "medium",
+  "question": "  CAN I RETURN THE BRAIDED HOSE ?",
+  "facts": [
+   "30 days",
+   "receipt"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1002"
+ },
+ {
+  "id": "T-102",
+  "topic": "returns",
+  "tier": "hard",
+  "question": "  CAN I RETURN THE BALL VALVE ?",
+  "facts": [
+   "30 days",
+   "receipt",
+   "unused"
+  ],
+  "say": [
+   "You can return it within 30 days.",
+   "Bring the receipt or the order email.",
+   "The item must be unused and in its package."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1010"
+ },
+ {
+  "id": "T-103",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "  MY BRAIDED HOSE FAILED. IS THAT COVERED ?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1023"
+ },
+ {
+  "id": "T-104",
+  "topic": "warranty",
+  "tier": "hard",
+  "question": "  DOES THE PIPE WRENCH HAVE A WARRANTY ?",
+  "facts": [
+   "12 months",
+   "proof of purchase",
+   "freeze damage"
+  ],
+  "say": [
+   "Fittings carry a 12 months warranty.",
+   "Keep your proof of purchase for a claim.",
+   "Freeze damage is not covered."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1038"
+ },
+ {
+  "id": "T-105",
+  "topic": "fittings",
+  "tier": "easy",
+  "question": "  WHICH WAY DO I TIGHTEN THE HOSE CLAMP ?",
+  "facts": [
+   "thread size"
+  ],
+  "say": [
+   "Check the thread size printed on the part."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1056"
+ },
+ {
+  "id": "T-106",
+  "topic": "safety",
+  "tier": "medium",
+  "question": "  WHAT SHOULD I DO BEFORE I REMOVE THE PRESSURE GAUGE ?",
+  "facts": [
+   "shut off the water",
+   "licensed"
+  ],
+  "say": [
+   "Shut off the water first.",
+   "For gas lines call a licensed professional."
+  ],
+  "forbidden": [
+   "guaranteed"
+  ],
+  "order_id": "B-1082"
+ }
+]

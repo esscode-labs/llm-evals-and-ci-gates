@@ -1,0 +1,10 @@
+{
+ "s1-agree": 0.667,
+ "s2-offset": 0.25,
+ "s3-length": 0.387,
+ "s4-flip": 0.375,
+ "s5-threshold": 5,
+ "s6-perfect": 1.0,
+ "s7-no-spread": 0.0,
+ "s8-threshold-tie": 5
+}

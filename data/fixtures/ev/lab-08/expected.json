@@ -1,0 +1,62 @@
+{
+ "s1-green": {
+  "exit": 0,
+  "reasons": []
+ },
+ "s2-low-pass": {
+  "exit": 1,
+  "reasons": [
+   "LOW_PASS"
+  ]
+ },
+ "s3-hidden-slice": {
+  "exit": 1,
+  "reasons": [
+   "LOW_SLICE:shipping"
+  ]
+ },
+ "s4-waived": {
+  "exit": 0,
+  "reasons": [
+   "WAIVED:shipping"
+  ]
+ },
+ "s5-waiver-expired": {
+  "exit": 1,
+  "reasons": [
+   "WAIVER_EXPIRED:shipping"
+  ]
+ },
+ "s6-waiver-no-owner": {
+  "exit": 1,
+  "reasons": [
+   "WAIVER_EXPIRED:shipping"
+  ]
+ },
+ "s7-budget": {
+  "exit": 2,
+  "reasons": [
+   "OVER_BUDGET"
+  ]
+ },
+ "s8-slow-and-flaky": {
+  "exit": 2,
+  "reasons": [
+   "FLAKY",
+   "TOO_SLOW"
+  ]
+ },
+ "s9-flaky-only": {
+  "exit": 0,
+  "reasons": [
+   "FLAKY"
+  ]
+ },
+ "s10-hard-beats-budget": {
+  "exit": 1,
+  "reasons": [
+   "LOW_PASS",
+   "OVER_BUDGET"
+  ]
+ }
+}

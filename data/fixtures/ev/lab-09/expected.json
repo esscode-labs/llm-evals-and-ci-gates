@@ -1,0 +1,23 @@
+{
+ "s1-clean": [],
+ "s2-double": [
+  "DOUBLE_CALL"
+ ],
+ "s3-args": [
+  "WRONG_ARGS"
+ ],
+ "s4-loop": [
+  "STEP_LIMIT"
+ ],
+ "s5-easy-ok": [],
+ "s6-forbidden": [
+  "FORBIDDEN_TOOL"
+ ],
+ "s7-missing": [
+  "MISSING_TOOL"
+ ],
+ "s8-order": [
+  "WRONG_ORDER"
+ ],
+ "s9-same-tool-other-args": []
+}

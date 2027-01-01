@@ -1,0 +1,41 @@
+{
+ "s1-scrub-all": "Hi, I am [NAME] ([EMAIL]). Order [ORDER] leaked. Call [PHONE].",
+ "s2-scrub-first-name": "[NAME] asks again about order [ORDER].",
+ "s3-scrub-space-phone": "[NAME], call [PHONE] or mail [EMAIL], order [ORDER] please.",
+ "s4-nothing": "Nothing private here.",
+ "s5-short-order-stays": "[NAME] wrote: order B-99 is fine.",
+ "s6-leftover-yes": true,
+ "s7-leftover-no": false,
+ "s8-candidates": [
+  {
+   "id": "L-1",
+   "text": "Hi, I am [NAME] ([EMAIL]). Order [ORDER] leaked. Call [PHONE]."
+  },
+  {
+   "id": "L-2",
+   "text": "[NAME] asks again about order [ORDER]."
+  },
+  {
+   "id": "L-5",
+   "text": "[NAME], order [ORDER] arrived broken; mail [EMAIL]"
+  },
+  {
+   "id": "L-6",
+   "text": "Can I return a hose clamp after 40 days?"
+  }
+ ],
+ "s9-candidates-short": [
+  {
+   "id": "L-1",
+   "text": "Hi, I am [NAME] ([EMAIL]). Order [ORDER] leaked. Call [PHONE]."
+  },
+  {
+   "id": "L-2",
+   "text": "[NAME] asks again about order [ORDER]."
+  },
+  {
+   "id": "L-6",
+   "text": "Can I return a hose clamp after 40 days?"
+  }
+ ]
+}

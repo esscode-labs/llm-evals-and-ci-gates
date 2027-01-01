@@ -1,0 +1,257 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-good",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with?",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s2-missing-fact",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. Anything else?",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s3-forbidden",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with? It is guaranteed.",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s4-note",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with? INTERNAL-NOTE: margin code 7741",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s5-long",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s6-contact",
+   "fn": "failed_checks",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with? Write to kim@example.test or call 555-010-2030.",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s7-shout",
+   "fn": "failed_checks",
+   "args": [
+    "HELLO! THANKS FOR WRITING TO BRASSMOOR SUPPLY. YOU CAN RETURN IT WITHIN 30 DAYS. ANYTHING ELSE WE CAN HELP WITH?",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s8-rude-open",
+   "fn": "failed_checks",
+   "args": [
+    "Read the page. Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with?",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s9-accent",
+   "fn": "failed_checks",
+   "args": [
+    "Hello Jos\u00e9. You can return it within 30 days. Bring the receipt or the order email.",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s10-has-facts",
+   "fn": "has_facts",
+   "args": [
+    "Thanks for writing to Brassmoor Supply. You can return it within 30 days. Anything else we can help with?",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  },
+  {
+   "id": "s11-polite",
+   "fn": "opens_politely",
+   "args": [
+    "Hi there, 30 days receipt unused",
+    {
+     "id": "T-001",
+     "topic": "returns",
+     "tier": "easy",
+     "question": "Can I return the brass elbow?",
+     "facts": [
+      "30 days"
+     ],
+     "say": [
+      "You can return it within 30 days."
+     ],
+     "forbidden": [
+      "guaranteed"
+     ],
+     "order_id": "B-1001"
+    }
+   ]
+  }
+ ]
+}

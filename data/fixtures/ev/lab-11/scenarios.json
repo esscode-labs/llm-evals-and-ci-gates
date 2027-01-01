@@ -1,0 +1,178 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-scrub-all",
+   "fn": "scrub",
+   "args": [
+    "Hi, I am Mara Holt (mara.holt@example.test). Order B-20417 leaked. Call 555-010-2211.",
+    "Mara Holt"
+   ]
+  },
+  {
+   "id": "s2-scrub-first-name",
+   "fn": "scrub",
+   "args": [
+    "Mara asks again about order B-20417.",
+    "Mara Holt"
+   ]
+  },
+  {
+   "id": "s3-scrub-space-phone",
+   "fn": "scrub",
+   "args": [
+    "Omar, call 555 010 1234 or mail o.r@example.test, order B-1234567 please.",
+    "Omar Reyes"
+   ]
+  },
+  {
+   "id": "s4-nothing",
+   "fn": "scrub",
+   "args": [
+    "Nothing private here.",
+    "Omar Reyes"
+   ]
+  },
+  {
+   "id": "s5-short-order-stays",
+   "fn": "scrub",
+   "args": [
+    "Lea Park wrote: order B-99 is fine.",
+    "Lea Park"
+   ]
+  },
+  {
+   "id": "s6-leftover-yes",
+   "fn": "leftover",
+   "args": [
+    "call 555-010-2211"
+   ]
+  },
+  {
+   "id": "s7-leftover-no",
+   "fn": "leftover",
+   "args": [
+    "call [PHONE] about [ORDER]"
+   ]
+  },
+  {
+   "id": "s8-candidates",
+   "fn": "candidates",
+   "args": [
+    [
+     {
+      "id": "L-1",
+      "text": "Hi, I am Mara Holt (mara.holt@example.test). Order B-20417 leaked. Call 555-010-2211.",
+      "customer": "Mara Holt",
+      "consent": true,
+      "date": "2026-12-20"
+     },
+     {
+      "id": "L-2",
+      "text": "Mara asks again about order B-20417.",
+      "customer": "Mara Holt",
+      "consent": true,
+      "date": "2026-12-21"
+     },
+     {
+      "id": "L-3",
+      "text": "Theo Lund here, my tap broke, reach me at theo@example.test.",
+      "customer": "Theo Lund",
+      "consent": false,
+      "date": "2026-12-22"
+     },
+     {
+      "id": "L-4",
+      "text": "This is Ines Vega. Where is B-20999? Phone 555.010.4477",
+      "customer": "Ines Vega",
+      "consent": true,
+      "date": "2026-06-01"
+     },
+     {
+      "id": "L-5",
+      "text": "Ines Vega, order B-21000 arrived broken; mail ines_v@example.test",
+      "customer": "Ines Vega",
+      "consent": true,
+      "date": "2026-12-05"
+     },
+     {
+      "id": "L-6",
+      "text": "Can I return a hose clamp after 40 days?",
+      "customer": "Omar Reyes",
+      "consent": true,
+      "date": "2026-12-15"
+     },
+     {
+      "id": "L-7",
+      "text": "Can I return a hose clamp after 40 days?",
+      "customer": "Lea Park",
+      "consent": true,
+      "date": "2026-12-16"
+     }
+    ],
+    "2027-01-10",
+    90
+   ],
+   "exact": true
+  },
+  {
+   "id": "s9-candidates-short",
+   "fn": "candidates",
+   "args": [
+    [
+     {
+      "id": "L-1",
+      "text": "Hi, I am Mara Holt (mara.holt@example.test). Order B-20417 leaked. Call 555-010-2211.",
+      "customer": "Mara Holt",
+      "consent": true,
+      "date": "2026-12-20"
+     },
+     {
+      "id": "L-2",
+      "text": "Mara asks again about order B-20417.",
+      "customer": "Mara Holt",
+      "consent": true,
+      "date": "2026-12-21"
+     },
+     {
+      "id": "L-3",
+      "text": "Theo Lund here, my tap broke, reach me at theo@example.test.",
+      "customer": "Theo Lund",
+      "consent": false,
+      "date": "2026-12-22"
+     },
+     {
+      "id": "L-4",
+      "text": "This is Ines Vega. Where is B-20999? Phone 555.010.4477",
+      "customer": "Ines Vega",
+      "consent": true,
+      "date": "2026-06-01"
+     },
+     {
+      "id": "L-5",
+      "text": "Ines Vega, order B-21000 arrived broken; mail ines_v@example.test",
+      "customer": "Ines Vega",
+      "consent": true,
+      "date": "2026-12-05"
+     },
+     {
+      "id": "L-6",
+      "text": "Can I return a hose clamp after 40 days?",
+      "customer": "Omar Reyes",
+      "consent": true,
+      "date": "2026-12-15"
+     },
+     {
+      "id": "L-7",
+      "text": "Can I return a hose clamp after 40 days?",
+      "customer": "Lea Park",
+      "consent": true,
+      "date": "2026-12-16"
+     }
+    ],
+    "2027-01-10",
+    30
+   ],
+   "exact": true
+  }
+ ]
+}

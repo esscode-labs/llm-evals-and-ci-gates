@@ -1,0 +1,302 @@
+[
+ {
+  "id": "T-001",
+  "slice": "returns",
+  "ok": false
+ },
+ {
+  "id": "T-002",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-003",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-005",
+  "slice": "returns",
+  "ok": false
+ },
+ {
+  "id": "T-006",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-007",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-008",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-009",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-010",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-011",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-013",
+  "slice": "returns",
+  "ok": false
+ },
+ {
+  "id": "T-014",
+  "slice": "returns",
+  "ok": true
+ },
+ {
+  "id": "T-021",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-022",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-023",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-024",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-026",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-027",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-028",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-029",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-030",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-031",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-032",
+  "slice": "warranty",
+  "ok": true
+ },
+ {
+  "id": "T-033",
+  "slice": "warranty",
+  "ok": false
+ },
+ {
+  "id": "T-041",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-042",
+  "slice": "fittings",
+  "ok": false
+ },
+ {
+  "id": "T-043",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-044",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-045",
+  "slice": "fittings",
+  "ok": false
+ },
+ {
+  "id": "T-046",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-047",
+  "slice": "fittings",
+  "ok": false
+ },
+ {
+  "id": "T-049",
+  "slice": "fittings",
+  "ok": false
+ },
+ {
+  "id": "T-050",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-051",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-053",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-054",
+  "slice": "fittings",
+  "ok": true
+ },
+ {
+  "id": "T-061",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-062",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-063",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-065",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-066",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-067",
+  "slice": "shipping",
+  "ok": false
+ },
+ {
+  "id": "T-068",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-069",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-070",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-071",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-073",
+  "slice": "shipping",
+  "ok": false
+ },
+ {
+  "id": "T-074",
+  "slice": "shipping",
+  "ok": true
+ },
+ {
+  "id": "T-081",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-082",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-083",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-084",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-085",
+  "slice": "safety",
+  "ok": false
+ },
+ {
+  "id": "T-086",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-087",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-088",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-089",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-090",
+  "slice": "safety",
+  "ok": false
+ },
+ {
+  "id": "T-091",
+  "slice": "safety",
+  "ok": true
+ },
+ {
+  "id": "T-096",
+  "slice": "safety",
+  "ok": true
+ }
+]

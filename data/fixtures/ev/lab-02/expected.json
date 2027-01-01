@@ -1,0 +1,28 @@
+{
+ "s1-good": [],
+ "s2-missing-fact": [
+  "has_facts"
+ ],
+ "s3-forbidden": [
+  "no_forbidden"
+ ],
+ "s4-note": [
+  "no_forbidden"
+ ],
+ "s5-long": [
+  "short_enough"
+ ],
+ "s6-contact": [
+  "no_contact_details"
+ ],
+ "s7-shout": [
+  "not_shouting",
+  "opens_politely"
+ ],
+ "s8-rude-open": [
+  "opens_politely"
+ ],
+ "s9-accent": [],
+ "s10-has-facts": true,
+ "s11-polite": true
+}

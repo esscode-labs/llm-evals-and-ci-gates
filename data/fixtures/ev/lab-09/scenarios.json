@@ -1,0 +1,484 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-clean",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1003"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-003"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2-double",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1003"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1003"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-003"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3-args",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": null
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-003"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-loop",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1003"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-003"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5-easy-ok",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1001"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-001"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6-forbidden",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1003"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {
+       "case": "T-003"
+      }
+     },
+     {
+      "tool": "delete_order",
+      "args": {}
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7-missing",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_policy",
+      "args": {
+       "topic": "returns"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8-order",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "send_reply",
+      "args": {}
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1"
+      }
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9-same-tool-other-args",
+   "fn": "check_trace",
+   "args": [
+    [
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-1"
+      }
+     },
+     {
+      "tool": "lookup_order",
+      "args": {
+       "order_id": "B-2"
+      }
+     },
+     {
+      "tool": "send_reply",
+      "args": {}
+     }
+    ],
+    {
+     "max_steps": 6,
+     "forbidden": [
+      "delete_order"
+     ],
+     "must_call": [
+      "lookup_order",
+      "send_reply"
+     ],
+     "required_args": {
+      "lookup_order": [
+       "order_id"
+      ]
+     },
+     "no_repeat": [
+      "lookup_order"
+     ],
+     "order": [
+      [
+       "lookup_order",
+       "send_reply"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-green",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s2-low-pass",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.8,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s3-hidden-slice",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.4
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s4-waived",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [
+      {
+       "slice": "shipping",
+       "owner": "wren",
+       "expires": "2027-02-01"
+      }
+     ],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.4
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s5-waiver-expired",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [
+      {
+       "slice": "shipping",
+       "owner": "wren",
+       "expires": "2027-01-05"
+      }
+     ],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.4
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s6-waiver-no-owner",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [
+      {
+       "slice": "shipping",
+       "owner": "",
+       "expires": "2027-02-01"
+      }
+     ],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.4
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s7-budget",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 140,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  },
+  {
+   "id": "s8-slow-and-flaky",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 80,
+     "p95_ms": 3000,
+     "flaky": [
+      "T-005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9-flaky-only",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.9,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 80,
+     "p95_ms": 1500,
+     "flaky": [
+      "T-005",
+      "T-006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10-hard-beats-budget",
+   "fn": "decide",
+   "args": [
+    {
+     "min_pass": 0.85,
+     "min_slice": 0.7,
+     "max_cost": 100,
+     "max_p95_ms": 2000,
+     "waivers": [],
+     "today": "2027-01-10"
+    },
+    {
+     "pass_rate": 0.5,
+     "slices": {
+      "returns": 0.9,
+      "shipping": 0.88
+     },
+     "cost": 500,
+     "p95_ms": 1500,
+     "flaky": []
+    }
+   ]
+  }
+ ]
+}

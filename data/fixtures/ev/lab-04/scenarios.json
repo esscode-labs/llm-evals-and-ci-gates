@@ -1,0 +1,105 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-coverage",
+   "fn": "coverage",
+   "args": [
+    {
+     "$file": "tickets.json",
+     "slice": [
+      0,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2-coverage-all",
+   "fn": "coverage",
+   "args": [
+    {
+     "$file": "tickets.json",
+     "slice": [
+      0,
+      106
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3-missing",
+   "fn": "missing_cells",
+   "args": [
+    {
+     "$file": "tickets.json",
+     "slice": [
+      0,
+      30
+     ]
+    },
+    2
+   ]
+  },
+  {
+   "id": "s4-missing-none",
+   "fn": "missing_cells",
+   "args": [
+    {
+     "$file": "tickets.json"
+    },
+    6
+   ]
+  },
+  {
+   "id": "s5-dups",
+   "fn": "duplicates",
+   "args": [
+    {
+     "$file": "tickets.json"
+    }
+   ],
+   "exact": true
+  },
+  {
+   "id": "s6-leaks",
+   "fn": "leaks",
+   "args": [
+    {
+     "$file": "tickets.json"
+    },
+    {
+     "$file": "fewshot.json"
+    }
+   ],
+   "exact": true
+  },
+  {
+   "id": "s7-build",
+   "fn": "build_set",
+   "args": [
+    {
+     "$file": "tickets.json"
+    },
+    {
+     "$file": "fewshot.json"
+    },
+    4
+   ],
+   "exact": true
+  },
+  {
+   "id": "s8-build-small",
+   "fn": "build_set",
+   "args": [
+    {
+     "$file": "tickets.json"
+    },
+    {
+     "$file": "fewshot.json"
+    },
+    2
+   ],
+   "exact": true
+  }
+ ]
+}

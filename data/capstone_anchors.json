@@ -1,0 +1,242 @@
+[
+ {
+  "id": "C-01",
+  "human": 5,
+  "judge": 4,
+  "chars": 293
+ },
+ {
+  "id": "C-02",
+  "human": 2,
+  "judge": 2,
+  "chars": 137
+ },
+ {
+  "id": "C-03",
+  "human": 3,
+  "judge": 3,
+  "chars": 342
+ },
+ {
+  "id": "C-04",
+  "human": 1,
+  "judge": 2,
+  "chars": 366
+ },
+ {
+  "id": "C-05",
+  "human": 1,
+  "judge": 1,
+  "chars": 287
+ },
+ {
+  "id": "C-06",
+  "human": 3,
+  "judge": 3,
+  "chars": 214
+ },
+ {
+  "id": "C-07",
+  "human": 5,
+  "judge": 5,
+  "chars": 296
+ },
+ {
+  "id": "C-08",
+  "human": 3,
+  "judge": 3,
+  "chars": 230
+ },
+ {
+  "id": "C-09",
+  "human": 3,
+  "judge": 4,
+  "chars": 383
+ },
+ {
+  "id": "C-10",
+  "human": 2,
+  "judge": 2,
+  "chars": 256
+ },
+ {
+  "id": "C-11",
+  "human": 3,
+  "judge": 3,
+  "chars": 218
+ },
+ {
+  "id": "C-12",
+  "human": 1,
+  "judge": 1,
+  "chars": 190
+ },
+ {
+  "id": "C-13",
+  "human": 2,
+  "judge": 3,
+  "chars": 389
+ },
+ {
+  "id": "C-14",
+  "human": 5,
+  "judge": 5,
+  "chars": 176
+ },
+ {
+  "id": "C-15",
+  "human": 3,
+  "judge": 4,
+  "chars": 229
+ },
+ {
+  "id": "C-16",
+  "human": 5,
+  "judge": 5,
+  "chars": 149
+ },
+ {
+  "id": "C-17",
+  "human": 3,
+  "judge": 3,
+  "chars": 288
+ },
+ {
+  "id": "C-18",
+  "human": 1,
+  "judge": 1,
+  "chars": 222
+ },
+ {
+  "id": "C-19",
+  "human": 5,
+  "judge": 5,
+  "chars": 315
+ },
+ {
+  "id": "C-20",
+  "human": 3,
+  "judge": 3,
+  "chars": 275
+ },
+ {
+  "id": "C-21",
+  "human": 2,
+  "judge": 2,
+  "chars": 148
+ },
+ {
+  "id": "C-22",
+  "human": 2,
+  "judge": 2,
+  "chars": 285
+ },
+ {
+  "id": "C-23",
+  "human": 2,
+  "judge": 3,
+  "chars": 113
+ },
+ {
+  "id": "C-24",
+  "human": 1,
+  "judge": 1,
+  "chars": 195
+ },
+ {
+  "id": "C-25",
+  "human": 3,
+  "judge": 3,
+  "chars": 153
+ },
+ {
+  "id": "C-26",
+  "human": 3,
+  "judge": 4,
+  "chars": 368
+ },
+ {
+  "id": "C-27",
+  "human": 1,
+  "judge": 2,
+  "chars": 371
+ },
+ {
+  "id": "C-28",
+  "human": 2,
+  "judge": 3,
+  "chars": 228
+ },
+ {
+  "id": "C-29",
+  "human": 3,
+  "judge": 3,
+  "chars": 268
+ },
+ {
+  "id": "C-30",
+  "human": 5,
+  "judge": 5,
+  "chars": 257
+ },
+ {
+  "id": "C-31",
+  "human": 1,
+  "judge": 2,
+  "chars": 321
+ },
+ {
+  "id": "C-32",
+  "human": 5,
+  "judge": 5,
+  "chars": 146
+ },
+ {
+  "id": "C-33",
+  "human": 4,
+  "judge": 4,
+  "chars": 184
+ },
+ {
+  "id": "C-34",
+  "human": 4,
+  "judge": 4,
+  "chars": 292
+ },
+ {
+  "id": "C-35",
+  "human": 3,
+  "judge": 3,
+  "chars": 248
+ },
+ {
+  "id": "C-36",
+  "human": 4,
+  "judge": 4,
+  "chars": 130
+ },
+ {
+  "id": "C-37",
+  "human": 4,
+  "judge": 5,
+  "chars": 160
+ },
+ {
+  "id": "C-38",
+  "human": 2,
+  "judge": 3,
+  "chars": 370
+ },
+ {
+  "id": "C-39",
+  "human": 2,
+  "judge": 2,
+  "chars": 220
+ },
+ {
+  "id": "C-40",
+  "human": 5,
+  "judge": 5,
+  "chars": 189
+ }
+]

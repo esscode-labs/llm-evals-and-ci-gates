@@ -1,0 +1,304 @@
+{
+ "scenarios": [
+  {
+   "id": "s1-same",
+   "fn": "percent_agreement",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s2-part",
+   "fn": "percent_agreement",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "bad",
+     "bad",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "bad",
+     "bad",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s3-kappa-same",
+   "fn": "cohens_kappa",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s4-kappa-part",
+   "fn": "cohens_kappa",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "bad",
+     "bad",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "bad",
+     "bad",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s5-kappa-skew",
+   "fn": "cohens_kappa",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "bad"
+    ],
+    [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s6-kappa-opposite",
+   "fn": "cohens_kappa",
+   "args": [
+    [
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad"
+    ],
+    [
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s7-diff",
+   "fn": "disagreements",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "bad",
+     "bad",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "bad",
+     "bad",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s8-verdict-rewrite",
+   "fn": "rubric_verdict",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "bad",
+     "bad",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "bad",
+     "bad",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s9-verdict-stable",
+   "fn": "rubric_verdict",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "bad",
+     "ok",
+     "ok",
+     "bad",
+     "ok",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": "s10-all-same-label",
+   "fn": "cohens_kappa",
+   "args": [
+    [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   ]
+  }
+ ]
+}
